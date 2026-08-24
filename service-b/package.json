@@ -1,0 +1,35 @@
+{
+  "name": "service-b",
+  "version": "1.0.0",
+  "description": "Subscribes to Service A events, stores logs, queries logs, generates PDF reports with charts",
+  "type": "commonjs",
+  "scripts": {
+    "build": "nest build",
+    "start": "node dist/main.js",
+    "start:dev": "nest start --watch",
+    "start:prod": "node dist/main.js",
+    "test": "node --test --experimental-strip-types 'src/**/*.spec.ts'"
+  },
+  "dependencies": {
+    "@nestjs/common": "^11.1.28",
+    "@nestjs/core": "^11.1.28",
+    "@nestjs/platform-express": "^11.2.0",
+    "@nestjs/microservices": "^11.1.28",
+    "@nestjs/swagger": "^11.2.6",
+    "@nestjs/config": "^4.0.2",
+    "mongodb": "^7.5.0",
+    "ioredis": "^5.11.1",
+    "class-validator": "^0.15.1",
+    "class-transformer": "^0.5.1",
+    "pdfkit": "^0.20.1",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2"
+  },
+  "devDependencies": {
+    "@nestjs/cli": "^11.0.10",
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.13.10",
+    "@types/pdfkit": "^0.17.6",
+    "typescript": "^5.7.3"
+  }
+}

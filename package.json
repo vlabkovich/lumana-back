@@ -1,0 +1,21 @@
+{
+  "name": "lumana-back",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Root workspace for Lumana back: shared lib + service-a + service-b",
+  "workspaces": [
+    "libs/shared",
+    "service-a",
+    "service-b"
+  ],
+  "scripts": {
+    "build:shared": "npm run build --workspace=@lumana/shared",
+    "build:a": "npm run build --workspace=service-a",
+    "build:b": "npm run build --workspace=service-b",
+    "build": "npm run build:shared && npm run build:a && npm run build:b",
+    "start:a": "npm run start --workspace=service-a",
+    "start:b": "npm run start --workspace=service-b",
+    "dev:a": "npm run start:dev --workspace=service-a",
+    "dev:b": "npm run start:dev --workspace=service-b"
+  }
+}

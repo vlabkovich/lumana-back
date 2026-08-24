@@ -1,0 +1,22 @@
+{
+  "name": "@lumana/shared",
+  "version": "1.0.0",
+  "description": "Shared library: DB connections, Redis, DTOs, filters, event contracts",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "commonjs",
+  "scripts": {
+    "build": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "mongodb": "^7.5.0",
+    "ioredis": "^5.11.1",
+    "class-validator": "^0.15.1",
+    "class-transformer": "^0.5.1",
+    "@nestjs/common": "^11.1.28"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "@types/express": "^5.0.1"
+  }
+}

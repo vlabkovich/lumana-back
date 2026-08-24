@@ -1,0 +1,5 @@
+.env
+node_modules
+libs/shared/dist
+service-a/dist
+service-b/dist
